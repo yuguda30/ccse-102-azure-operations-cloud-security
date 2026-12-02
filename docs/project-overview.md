@@ -1,16 +1,18 @@
 # Project Overview
 
-**Project:** CCSE-102: Azure Operations & Cloud Security Lab
-**Author:** [YOUR FULL NAME]
+**Project:** CCSE-102: Azure Operations & Cloud Security Lab  
+**Author:** Muhammad Yuguda  
 **Programme:** ICDFA Certified Cloud Security Engineer (CCSE), module CCSE-102: Azure Operations & Administration
 
 ## Purpose
 
-This is my first cloud security portfolio project. It documents four practical laboratories I completed using the ICDFA offline Azure-style simulator (`azlocal.py`) on Ubuntu Linux. The goal was to practise cloud operations and security thinking: governance, access control, network rules, storage hardening, integrity checks, recovery, monitoring and risk assessment.
+This is one of my hands-on cloud security portfolio projects. It documents four practical laboratories I completed as part of the ICDFA Certified Cloud Security Engineer (CCSE) programme, using the ICDFA offline Azure-style simulator (`azlocal.py`) on Ubuntu Linux.
+
+The project focuses on applying cloud operations and security concepts through practical exercises covering resource governance, access control, network rules, storage hardening, data integrity, recovery, monitoring and risk assessment.
 
 ## Background
 
-Before this module I completed the 3MTT programme and built Azure knowledge through training, including AZ-900. CCSE-102 let me apply that knowledge hands-on in a controlled setting.
+Before this module, I completed the 3MTT Cloud Computing programme and developed my foundational Azure knowledge through training, including Microsoft Azure Fundamentals (AZ-900). CCSE-102 gave me an opportunity to apply and strengthen that knowledge through hands-on exercises in a controlled, offline environment.
 
 ## What this project is
 
@@ -22,7 +24,7 @@ Before this module I completed the 3MTT programme and built Azure knowledge thro
 
 - Not a live Azure deployment. No Azure subscription or tenant was used.
 - Not a production system or a security product.
-- Not a replacement for my separate PDF assessment report, which is submitted through the ICDFA workflow.
+- Not a replacement for my separate PDF assessment report, which was submitted through the ICDFA workflow.
 
 ## The four labs
 
