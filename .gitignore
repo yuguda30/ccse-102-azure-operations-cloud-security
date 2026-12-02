@@ -1,0 +1,51 @@
+# ---------------------------------------------------------------
+# Security hygiene: never commit secrets
+# ---------------------------------------------------------------
+.env
+.env.*
+*.pem
+*.key
+*.ppk
+id_rsa*
+id_ed25519*
+id_ecdsa*
+*.p12
+*.pfx
+passwords*
+*password*.txt
+secrets*
+credentials*
+
+# ---------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# ---------------------------------------------------------------
+# Simulator runtime state (precautionary)
+# I do not know exactly which state files azlocal.py writes locally.
+# Check your lab directory before pushing, and add the real names here
+# if they contain anything personal or irrelevant.
+# ---------------------------------------------------------------
+.azlocal/
+azlocal_state*
+
+# ---------------------------------------------------------------
+# Editor and operating-system files
+# ---------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ---------------------------------------------------------------
+# NOTE: evidence/, risk-register/, the JSON report and screenshots
+# are intentionally NOT ignored. Inspect every file before pushing.
+# ---------------------------------------------------------------
