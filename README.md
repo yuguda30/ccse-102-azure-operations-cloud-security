@@ -6,15 +6,15 @@
 ![Cloud](https://img.shields.io/badge/live%20Azure-not%20used-lightgrey)
 ![License](https://img.shields.io/badge/license-MIT-yellow)
 
-This is my first cloud security project. I did it for the ICDFA Certified Cloud Security Engineer (CCSE) programme, in the CCSE-102 module on Azure operations and administration. Over four labs I worked through resource governance, RBAC, network rules, storage hardening, integrity checks, backup recovery, monitoring and risk assessment, using an offline Azure-style simulator on Ubuntu.
+This repository documents one of my hands-on cloud security projects, completed as part of my studies in the International Cybersecurity and Digital Forensics Academy (ICDFA) Certified Cloud Security Engineer (CCSE) programme. It covers the CCSE-102 module on Azure operations and administration. Across four practical labs, I worked through resource governance, role-based access control (RBAC), network security, storage hardening, data integrity, backup and recovery, monitoring, auditing and risk assessment using the ICDFA offline Azure-style simulator on Ubuntu.
 
-I came to this after the 3MTT programme and AZ-900. I wanted to see how those ideas hold up when I have to run the commands, break something on purpose, fix it and prove the fix worked.
+My learning journey includes the 3MTT Cloud Computing programme and Microsoft Azure Fundamentals (AZ-900). This project gave me an opportunity to put cloud administration and security concepts into practice by running commands, testing security weaknesses in a controlled environment, applying remediation and reviewing the resulting evidence.
 
-**Topics:** Cloud Security · Azure Administration · Linux · IAM · Network Security · Monitoring · Risk Management
+**Topics:** Cloud Security · Azure Administration · Linux · IAM · Network Security · Storage Security · Monitoring · Risk Management
 
-## Read this first: what is real and what is not
+## Read this first: what is real and what is simulated
 
-I don't want anyone to leave this repo thinking I deployed things in Azure, because I didn't.
+I want to be clear about the environment used in this project. I did not deploy or manage resources in a live Azure environment.
 
 - Every cloud-style resource (VM, NSG, storage, RBAC assignment, policy check, backup, monitoring rule) was **simulated** by the ICDFA simulator, `azlocal.py`, under a local subscription called `ICDFA-SIM-001`.
 - **No live Azure subscription or tenant was used.** Nothing here came from the Azure Portal.
@@ -138,7 +138,19 @@ A match means the file hasn't changed since I hashed it. It doesn't mean the con
 
 ## Repeating the labs
 
-You need the ICDFA lab package, which isn't included here. Extract it to `~/CCSE-102/lab`, then work through each lab's `commands.md` in order, since the later labs reuse resources from Lab 01. These commands are the ones from my original run; I haven't re-run them somewhere new. Where a command is marked `[VERIFY]`, check it against `python3 azlocal.py --help`.
+You need the ICDFA lab package, which isn't included here. Extract it, then work through each lab's `commands.md` in order.
+
+## Assessment Report
+
+The complete CCSE-102 practical assessment report is available in the
+[`report/`](report/) directory.
+
+It provides the formal written explanation of the four practical
+laboratories, including methodology, technical activities, findings,
+security observations and recommendations.
+
+The GitHub repository complements the report by providing supporting
+documentation, laboratory evidence, scripts and the final JSON record.
 
 ## Repository layout
 
@@ -148,6 +160,7 @@ You need the ICDFA lab package, which isn't included here. Extract it to `~/CCSE
 ├── labs/       one folder per lab: README, commands, findings, evidence index
 ├── evidence/   screenshots, logs, risk register, final JSON and checksum
 ├── samples/    the sample file used in Lab 03
+├── report/     Assessment-Report
 └── scripts/    checksum generate and verify helpers
 ```
 
@@ -169,7 +182,7 @@ I ran the practical work myself on my own Ubuntu VM with the supplied simulator.
 ## Author
 
 **Muhammad Yuguda**
-Cybersecurity graduate · ICDFA CCSE candidate
+Cybersecurity graduate · ICDFA CCSE student
 GitHub: [@yuguda30](https://github.com/yuguda30)
 
 ## Licence
