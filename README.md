@@ -21,8 +21,6 @@ I want to be clear about the environment used in this project. I did not deploy 
 - The one real thing was a small Python health-check service running on my Ubuntu VM at `127.0.0.1:8088`. It only listened on loopback, so it was never reachable from outside the machine.
 - The risky settings I mention (open SSH, public storage, HTTPS off) were deliberate test settings in the simulator. They were never real incidents.
 
-My formal write-up is a separate PDF submitted through ICDFA, so it isn't in this repo. This repository holds the supporting evidence, commands, notes and risk register.
-
 ## My setup
 
 | | |
