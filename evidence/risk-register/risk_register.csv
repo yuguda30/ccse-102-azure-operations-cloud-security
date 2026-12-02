@@ -1,0 +1,6 @@
+Risk ID,Asset/Process,Observed weakness,Likelihood (1-5),Impact (1-5),Risk score,Proposed control,Owner,Evidence reference,Residual risk
+R-001,Identity and access management,Risk of excessive permissions if role assignments are not reviewed,2,4,8,Apply least privilege and conduct regular access reviews,Security Administrator,Lab01 RBAC and authorisation denial,Low
+R-002,Network security,Unrestricted SSH access was temporarily introduced during testing,3,5,15,Restrict SSH to trusted IP ranges and review firewall rules,Network Administrator,Lab02 policy finding and remediation,Medium
+R-003,Cloud storage,Public access was temporarily enabled during testing,3,5,15,Disable public access and review storage permissions,Cloud Administrator,Lab03 policy before and after remediation,Low
+R-004,Data transmission,HTTPS-only enforcement was temporarily disabled,3,4,12,Enforce HTTPS for storage connections,Cloud Administrator,Lab03 storage policy findings,Low
+R-005,Virtual machine operations,High CPU utilisation reached 86% and 94%,3,3,9,Monitor resource utilisation and investigate unusual activity,IT Operations Team,Lab04 CPU alerts,Medium
