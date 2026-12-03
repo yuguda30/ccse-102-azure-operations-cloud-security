@@ -70,9 +70,9 @@ Save each original screenshot in the folder shown below. Keep the filenames exac
 A few checks are worth doing before committing the evidence:
 
 1. Confirm that each screenshot is present at the listed path and that its filename matches the index.
-2. Keep the original `cloud_operations_report.json` from the practical environment. Do not recreate or edit it to make it fit the repository.
+2. Keep the original `cloud_operations_report.json` from the practical environment.
 3. Run `./scripts/generate-checksum.sh` and `./scripts/verify-evidence.sh` from the repository root.
-4. Compare the generated hash with the value recorded in the assessment report. If the values differ, check that you have the correct original JSON file.
+4. Compare the generated hash with the value recorded in the assessment report. 
 5. Review all screenshots and logs for passwords, tokens, private keys or personal information before making the repository public.
 
 The screenshot entries are marked as added based on the completed evidence set. Keep the filenames and paths unchanged so the lab documentation continues to point to the correct files.
