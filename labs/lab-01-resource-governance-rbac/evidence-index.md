@@ -5,7 +5,7 @@ This index brings together the screenshots captured during Lab 01. The six evide
 ## E01-01: Resource group and tags
 
 - **Activity:** Resource group creation
-- **Evidence file:** `evidence/images/lab01-resource-governance/E01-01-resource-group-and-tags.PNG`
+- **Evidence file:** `evidence/images/lab01-resource-governance/E01-01-resource-group-and-tags.png`
 - **Commands:**
 
   ```text
