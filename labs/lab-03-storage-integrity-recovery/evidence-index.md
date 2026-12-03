@@ -1,152 +1,136 @@
 # Lab 03 Evidence Index: Storage Security, Integrity and Recovery
 
-> **Screenshots must be your own.** Every entry below is a placeholder until you add an original screenshot from your own practical work. Do not use stock images, edited images or screenshots from anyone else. Do not copy or fabricate terminal output.
-> Entries are shown in code formatting on purpose so that GitHub does not display broken images before the files exist.
+This index lists the screenshots captured during Lab 03. The evidence covers simulated storage configuration and security remediation, blob upload and SHA-256 integrity verification, storage inventory, and backup and recovery testing.
 
-Image folder: `evidence/images/lab03-storage-integrity-recovery/`
+**Evidence folder:** `evidence/images/lab03-storage-integrity-recovery/`
 
-Status values: `[PLACEHOLDER]` = screenshot not inserted yet. Change to `[INSERTED]` after you add the real file.
+All ten evidence screenshots are referenced below.
 
 ## E03-01: Storage creation and temporary insecure settings
 
-- **Lab / activity:** Lab 03, Simulated storage setup
-- **Expected file:** `evidence/images/lab03-storage-integrity-recovery/E03-01-storage-creation.png`
-- **Command(s) or action shown:**
-
+- **Activity:** Simulated storage setup
+- **Commands shown:**
   ```text
   python3 azlocal.py storage create sticdfalab --group rg-icdfa-lab
   python3 azlocal.py storage set sticdfalab --public-access true --https-only false
   ```
+- **Evidence:** Shows that the simulated storage resource `sticdfalab` was created and deliberately configured with public access enabled and HTTPS-only disabled for security testing. This was completed in the ICDFA simulator, not in a live Azure environment.
+- **Screenshot:** `E03-01-storage-creation.png`
 
-- **What it proves:** The simulated storage resource `sticdfalab` was created and then deliberately configured with public access enabled and HTTPS-only disabled for testing.
-- **Status:** `[PLACEHOLDER: insert original screenshot E03-01-storage-creation.png]`
-- **Embed once inserted:** `![E03-01 Storage creation and temporary insecure settings](../../evidence/images/lab03-storage-integrity-recovery/E03-01-storage-creation.png)`
+![E03-01 Storage creation and temporary insecure settings](../../evidence/images/lab03-storage-integrity-recovery/E03-01-storage-creation.png)
 
 ## E03-02: Storage policy findings before remediation
 
-- **Lab / activity:** Lab 03, Simulated security findings
-- **Expected file:** `evidence/images/lab03-storage-integrity-recovery/E03-02-storage-policy-before-remediation.png`
-- **Command(s) or action shown:**
-
+- **Activity:** Simulated security findings
+- **Command shown:**
   ```text
   python3 azlocal.py policy
   ```
+- **Evidence:** Shows the policy check identifying two simulated findings: `storage-private` because public access was enabled, and `storage-https` because HTTPS-only enforcement was disabled.
+- **Screenshot:** `E03-02-storage-policy-before-remediation.png`
 
-- **What it proves:** The policy check identified two simulated findings: `storage-private` (public access enabled) and `storage-https` (HTTPS not enforced).
-- **Status:** `[PLACEHOLDER: insert original screenshot E03-02-storage-policy-before-remediation.png]`
-- **Embed once inserted:** `![E03-02 Storage policy findings before remediation](../../evidence/images/lab03-storage-integrity-recovery/E03-02-storage-policy-before-remediation.png)`
+![E03-02 Storage policy findings before remediation](../../evidence/images/lab03-storage-integrity-recovery/E03-02-storage-policy-before-remediation.png)
 
 ## E03-03: Storage policy result after remediation
 
-- **Lab / activity:** Lab 03, Storage hardening
-- **Expected file:** `evidence/images/lab03-storage-integrity-recovery/E03-03-storage-policy-after-remediation.png`
-- **Command(s) or action shown:**
-
+- **Activity:** Storage hardening and policy re-check
+- **Commands shown:**
   ```text
   python3 azlocal.py storage set sticdfalab --public-access false --https-only true
   python3 azlocal.py policy
   ```
+- **Evidence:** Shows that public access was disabled and HTTPS-only enforcement was enabled. The following policy check showed no remaining findings.
+- **Screenshot:** `E03-03-storage-policy-after-remediation.png`
 
-- **What it proves:** Public access was disabled, HTTPS-only enforcement was enabled, and the following policy check showed no remaining findings.
-- **Status:** `[PLACEHOLDER: insert original screenshot E03-03-storage-policy-after-remediation.png]`
-- **Embed once inserted:** `![E03-03 Storage policy result after remediation](../../evidence/images/lab03-storage-integrity-recovery/E03-03-storage-policy-after-remediation.png)`
+![E03-03 Storage policy result after remediation](../../evidence/images/lab03-storage-integrity-recovery/E03-03-storage-policy-after-remediation.png)
 
 ## E03-04: Blob upload and SHA-256 record
 
-- **Lab / activity:** Lab 03, Blob upload
-- **Expected file:** `evidence/images/lab03-storage-integrity-recovery/E03-04-blob-upload.png`
-- **Command(s) or action shown:**
-
+- **Activity:** Simulated blob upload
+- **Command shown:**
   ```text
   python3 azlocal.py blob upload sticdfalab operations-file --file samples/operations_data.txt
   ```
+- **Evidence:** Shows `samples/operations_data.txt` (409 bytes) being uploaded as blob `operations-file`. The simulator recorded its SHA-256 digest (`c067bc4c...34f3`).
+- **Screenshot:** `E03-04-blob-upload.png`
 
-- **What it proves:** `samples/operations_data.txt` (409 bytes) was uploaded as blob `operations-file` and the simulator recorded its SHA-256 digest (`c067bc4c...34f3`).
-- **Status:** `[PLACEHOLDER: insert original screenshot E03-04-blob-upload.png]`
-- **Embed once inserted:** `![E03-04 Blob upload and SHA-256 record](../../evidence/images/lab03-storage-integrity-recovery/E03-04-blob-upload.png)`
+![E03-04 Blob upload and SHA-256 record](../../evidence/images/lab03-storage-integrity-recovery/E03-04-blob-upload.png)
 
 ## E03-05: Blob integrity verification
 
-- **Lab / activity:** Lab 03, Integrity verification
-- **Expected file:** `evidence/images/lab03-storage-integrity-recovery/E03-05-blob-integrity-verification.png`
-- **Command(s) or action shown:**
-
+- **Activity:** Blob integrity verification
+- **Command shown:**
   ```text
   python3 azlocal.py blob verify sticdfalab operations-file
   ```
+- **Evidence:** Shows that the actual and expected SHA-256 values matched and the simulator reported `integrity_ok: true`.
+- **Screenshot:** `E03-05-blob-integrity-verification.png`
 
-- **What it proves:** The actual and expected SHA-256 values matched and the simulator reported `integrity_ok: true`.
-- **Status:** `[PLACEHOLDER: insert original screenshot E03-05-blob-integrity-verification.png]`
-- **Embed once inserted:** `![E03-05 Blob integrity verification](../../evidence/images/lab03-storage-integrity-recovery/E03-05-blob-integrity-verification.png)`
+![E03-05 Blob integrity verification](../../evidence/images/lab03-storage-integrity-recovery/E03-05-blob-integrity-verification.png)
 
 ## E03-06: Storage inventory
 
-- **Lab / activity:** Lab 03, Inventory review
-- **Expected file:** `evidence/images/lab03-storage-integrity-recovery/E03-06-storage-inventory.png`
-- **Command(s) or action shown:**
-
+- **Activity:** Storage inventory review
+- **Command shown:**
   ```text
   python3 azlocal.py blob list sticdfalab
   ```
+- **Evidence:** Shows the storage inventory listing `operations-file` with its recorded size and SHA-256 digest.
+- **Screenshot:** `E03-06-storage-inventory.png`
 
-- **What it proves:** The inventory lists `operations-file` with its recorded size and SHA-256 digest.
-- **Status:** `[PLACEHOLDER: insert original screenshot E03-06-storage-inventory.png]`
-- **Embed once inserted:** `![E03-06 Storage inventory](../../evidence/images/lab03-storage-integrity-recovery/E03-06-storage-inventory.png)`
+![E03-06 Storage inventory](../../evidence/images/lab03-storage-integrity-recovery/E03-06-storage-inventory.png)
 
 ## E03-07: Backup creation
 
-- **Lab / activity:** Lab 03, Backup
-- **Expected file:** `evidence/images/lab03-storage-integrity-recovery/E03-07-backup-creation.png`
-- **Command(s) or action shown:**
-
+- **Activity:** Simulated backup creation
+- **Command shown:**
   ```text
   python3 azlocal.py backup create known-good
   ```
+- **Evidence:** Shows that the backup `known-good` was created and that its checksum (`db786045...64c5`) and backup path were recorded by the simulator.
+- **Screenshot:** `E03-07-backup-creation.png`
 
-- **What it proves:** The backup `known-good` was created and its checksum (`db786045...64c5`) and backup path were recorded by the simulator.
-- **Status:** `[PLACEHOLDER: insert original screenshot E03-07-backup-creation.png]`
-- **Embed once inserted:** `![E03-07 Backup creation](../../evidence/images/lab03-storage-integrity-recovery/E03-07-backup-creation.png)`
+![E03-07 Backup creation](../../evidence/images/lab03-storage-integrity-recovery/E03-07-backup-creation.png)
 
 ## E03-08: VM state before restore
 
-- **Lab / activity:** Lab 03, Recovery test (before)
-- **Expected file:** `evidence/images/lab03-storage-integrity-recovery/E03-08-vm-state-before-restore.png`
-- **Command(s) or action shown:**
-
+- **Activity:** Recovery test before restoration
+- **Commands shown:**
   ```text
   python3 azlocal.py vm stop vm-demo
   python3 azlocal.py vm list
   ```
+- **Evidence:** Shows the simulated VM `vm-demo` in the stopped state, establishing the before-state for the restore test.
+- **Screenshot:** `E03-08-vm-state-before-restore.png`
 
-- **What it proves:** The simulated VM `vm-demo` was stopped, giving a clear before-state for the restore test.
-- **Status:** `[PLACEHOLDER: insert original screenshot E03-08-vm-state-before-restore.png]`
-- **Embed once inserted:** `![E03-08 VM state before restore](../../evidence/images/lab03-storage-integrity-recovery/E03-08-vm-state-before-restore.png)`
+![E03-08 VM state before restore](../../evidence/images/lab03-storage-integrity-recovery/E03-08-vm-state-before-restore.png)
 
 ## E03-09: Backup restoration
 
-- **Lab / activity:** Lab 03, Recovery test (restore)
-- **Expected file:** `evidence/images/lab03-storage-integrity-recovery/E03-09-backup-restoration.png`
-- **Command(s) or action shown:**
-
+- **Activity:** Simulated backup restoration
+- **Command shown:**
   ```text
   python3 azlocal.py backup restore known-good --confirm
   ```
+- **Evidence:** Shows that the restore operation returned `verified: true`. The simulator also stated that uploaded blob files were **not** reverted, so this operation restored the inventory only; it did not restore uploaded blob contents.
+- **Screenshot:** `E03-09-backup-restoration.png`
 
-- **What it proves:** The restore returned `verified: true`. The simulator also stated that uploaded blob files were **not** reverted, so this is an inventory restore only (see the recovery limitation).
-- **Status:** `[PLACEHOLDER: insert original screenshot E03-09-backup-restoration.png]`
-- **Embed once inserted:** `![E03-09 Backup restoration](../../evidence/images/lab03-storage-integrity-recovery/E03-09-backup-restoration.png)`
+![E03-09 Backup restoration](../../evidence/images/lab03-storage-integrity-recovery/E03-09-backup-restoration.png)
 
 ## E03-10: VM state after restore
 
-- **Lab / activity:** Lab 03, Recovery test (after)
-- **Expected file:** `evidence/images/lab03-storage-integrity-recovery/E03-10-vm-state-after-restore.png`
-- **Command(s) or action shown:**
-
+- **Activity:** Recovery test after restoration
+- **Command shown:**
   ```text
   python3 azlocal.py vm list
   ```
+- **Evidence:** Shows the simulated VM `vm-demo` back in the running state after the restore operation.
+- **Screenshot:** `E03-10-vm-state-after-restore.png`
 
-- **What it proves:** The simulated VM `vm-demo` was back in the running state after the restore.
-- **Status:** `[PLACEHOLDER: insert original screenshot E03-10-vm-state-after-restore.png]`
-- **Embed once inserted:** `![E03-10 VM state after restore](../../evidence/images/lab03-storage-integrity-recovery/E03-10-vm-state-after-restore.png)`
+![E03-10 VM state after restore](../../evidence/images/lab03-storage-integrity-recovery/E03-10-vm-state-after-restore.png)
 
+## Evidence notes
+
+The storage configuration, policy, blob, integrity and backup screenshots document the Azure-style storage exercises completed in the ICDFA offline simulator. They should not be presented as live Azure storage deployment evidence.
+
+The recovery test demonstrates a verified inventory restore. The simulator explicitly indicates that uploaded blob files are not reverted by this restore operation, so the evidence should not be described as a complete restoration of blob contents.
