@@ -112,27 +112,27 @@ Each screenshot is from my own terminal or browser. Every one has an entry sayin
 
 ## Checking the final JSON
 
-The last step of Lab 04 generates `evidence/cloud_operations_report.json`, and I hashed that file so any later change would show up:
+The final JSON report was generated during Lab 04 and saved as 'evidence/cloud_operations_report.json'.
+
+The SHA-256 checksum is stored in 'evidence/SHA256SUMS.txt'. This allows the report's integrity to be checked if the file is copied or updated.
 
 ```bash
-mkdir -p evidence
-python3 azlocal.py report --output evidence/cloud_operations_report.json
-sha256sum evidence/cloud_operations_report.json
+python3 azlocal.py report --output /path/to/repository/evidence/cloud_operations_report.json
 ```
 
-The checksum is saved in `evidence/SHA256SUMS.txt`. To check it yourself from the repo root:
+To verify the report from the repository root, run:
 
 ```bash
 ./scripts/verify-evidence.sh
 ```
 
-The hash I recorded for the report is:
+The checksum recorded for the current report is:
 
 ```text
-3058292a6ac78a8c16d21a6d854cf1a0bcfcc590f2e4c0671c1da52abc7a4408
+c959f537a744c5be4e053c003523938ef4b4ce9c3d4251d793bb9b77d30ed8d4
 ```
 
-A match means the file hasn't changed since I hashed it. It doesn't mean the contents are correct.
+A successful checksum verification confirms that the file matches the recorded hash. It does not, by itself, establish that every item in the report is correct.
 
 ## Repeating the labs
 
