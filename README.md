@@ -100,7 +100,7 @@ Each screenshot is from my own terminal or browser. Every one has an entry sayin
 
 | Lab 01: write denied | Lab 02: SSH finding |
 | --- | --- |
-| ![E01-03 write denial](evidence/images/lab01-resource-governance/E01-03-write-denial.png) | ![E02-03 ssh exposure](evidence/images/lab02-compute-network-linux/E02-03-ssh-exposure-before-remediation.png) |
+| ![E01-03 write denial](evidence/images/lab01-resource-governance/E01-03-write-denial.PNG) | ![E02-03 ssh exposure](evidence/images/lab02-compute-network-linux/E02-03-ssh-exposure-before-remediation.png) |
 
 | Lab 02: port 8088 on localhost | Lab 03: integrity check |
 | --- | --- |
