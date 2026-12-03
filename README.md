@@ -100,15 +100,15 @@ Each screenshot is from my own terminal or browser. Every one has an entry sayin
 
 | Lab 01: write denied | Lab 02: SSH finding |
 | --- | --- |
-| ![E01-03 write denial](evidence/images/lab01-resource-governance/E01-03-write-denial.PNG) | ![E02-03 ssh exposure](evidence/images/lab02-compute-network-linux/E02-03-ssh-exposure-before-remediation.png) |
+| ![E01-03 write denial](evidence/images/lab01-resource-governance/E01-03-write-denial.PNG) | ![E02-03 ssh exposure](evidence/images/lab02-compute-network-linux/E02-03-ssh-exposure-before-remediation.PNG) |
 
 | Lab 02: port 8088 on localhost | Lab 03: integrity check |
 | --- | --- |
-| ![E02-06 port check](evidence/images/lab02-compute-network-linux/E02-06-localhost-port-verification.png) | ![E03-05 integrity](evidence/images/lab03-storage-integrity-recovery/E03-05-blob-integrity-verification.png) |
+| ![E02-06 port check](evidence/images/lab02-compute-network-linux/E02-06-localhost-port-verification.PNG) | ![E03-05 integrity](evidence/images/lab03-storage-integrity-recovery/E03-05-blob-integrity-verification.PNG) |
 
 | Lab 03: backup restore | Lab 04: CPU alerts |
 | --- | --- |
-| ![E03-09 restore](evidence/images/lab03-storage-integrity-recovery/E03-09-backup-restoration.png) | ![E04-03 alerts](evidence/images/lab04-monitoring-audit-assurance/E04-03-cpu-alerts.png) |
+| ![E03-09 restore](evidence/images/lab03-storage-integrity-recovery/E03-09-backup-restoration.PNG) | ![E04-03 alerts](evidence/images/lab04-monitoring-audit-assurance/E04-03-cpu-alerts.PNG) |
 
 ## Checking the final JSON
 
