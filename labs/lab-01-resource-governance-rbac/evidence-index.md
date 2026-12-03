@@ -16,7 +16,7 @@ This index brings together the screenshots captured during Lab 01. The six evide
 - **What the screenshot shows:** The simulated resource group `rg-icdfa-lab` was created with the tags `owner=Student` and `environment=training`. The group list confirms that it was created.
 - **Status:** Added
 
-![E01-01 Resource group and tags](../../evidence/images/lab01-resource-governance/E01-01-resource-group-and-tags.png)
+![E01-01 Resource group and tags](../../evidence/images/lab01-resource-governance/E01-01-resource-group-and-tags.PNG)
 
 ## E01-02: Reader role assignment
 
@@ -31,7 +31,7 @@ This index brings together the screenshots captured during Lab 01. The six evide
 - **What the screenshot shows:** The simulated principal `analyst` was assigned the Reader role at `group:rg-icdfa-lab` scope. This is the resource-group scope, not the subscription scope.
 - **Status:** Added
 
-![E01-02 Reader role assignment](../../evidence/images/lab01-resource-governance/E01-02-reader-role-assignment.png)
+![E01-02 Reader role assignment](../../evidence/images/lab01-resource-governance/E01-02-reader-role-assignment.PNG)
 
 ## E01-03: Write access check and denied VM creation
 
@@ -47,7 +47,7 @@ This index brings together the screenshots captured during Lab 01. The six evide
 - **What the screenshot shows:** The access check returned `permitted=false`, and the attempt by `analyst` to create a VM was denied. This demonstrates that the assigned Reader role does not provide write permission.
 - **Status:** Added
 
-![E01-03 Write access check and denied VM creation](../../evidence/images/lab01-resource-governance/E01-03-write-denial.png)
+![E01-03 Write access check and denied VM creation](../../evidence/images/lab01-resource-governance/E01-03-write-denial.PNG)
 
 ## E01-04: Resource lock and policy check
 
@@ -63,7 +63,7 @@ This index brings together the screenshots captured during Lab 01. The six evide
 - **What the screenshot shows:** A lock was applied to the simulated resource group. The policy check returned `checked=1`, `findings=0` and `simulation=true`.
 - **Status:** Added
 
-![E01-04 Resource lock and policy check](../../evidence/images/lab01-resource-governance/E01-04-resource-lock-and-policy.png)
+![E01-04 Resource lock and policy check](../../evidence/images/lab01-resource-governance/E01-04-resource-lock-and-policy.PNG)
 
 ## E01-05: Audit log review
 
@@ -78,7 +78,7 @@ This index brings together the screenshots captured during Lab 01. The six evide
 - **What the screenshot shows:** The simulator's audit log records the actors, actions and outcomes. The displayed activity includes the Reader assignment by `student-admin` with an `ok` outcome, the access check and the denied write attempt by `analyst`.
 - **Status:** Added
 
-![E01-05 Audit log review](../../evidence/images/lab01-resource-governance/E01-05-audit-log-review.png)
+![E01-05 Audit log review](../../evidence/images/lab01-resource-governance/E01-05-audit-log-review.PNG)
 
 ## E01-06: Resource group unlock
 
@@ -93,4 +93,4 @@ This index brings together the screenshots captured during Lab 01. The six evide
 - **What the screenshot shows:** The lock was removed after the governance test, returning the simulated resource group to its normal state.
 - **Status:** Added
 
-![E01-06 Resource group unlock](../../evidence/images/lab01-resource-governance/E01-06-resource-group-unlock.png)
+![E01-06 Resource group unlock](../../evidence/images/lab01-resource-governance/E01-06-resource-group-unlock.PNG)
