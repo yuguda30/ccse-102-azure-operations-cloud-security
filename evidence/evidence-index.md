@@ -1,10 +1,12 @@
 # Master Evidence Index
 
-This page keeps track of the screenshots and other supporting files for the four CCSE-102 practical laboratories. It also shows what still needs to be added to the repository.
+This page provides an overview of the screenshots and supporting files included in the repository for the four CCSE-102 practical laboratories.
 
-**Please use only evidence from your own practical work.** Screenshots should be genuine captures from the ICDFA offline simulator or your local Ubuntu environment. Do not use stock images, someone else's screenshots or recreated terminal output.
+It brings together the evidence from each lab and provides links to the individual evidence indexes, where the commands, activities and purpose of each screenshot are explained.
 
-The screenshot entries below are the evidence planned for the project. A status of **Not added yet** means the original screenshot still needs to be placed in the repository.
+All screenshot entries listed below have been added to their respective folders.
+
+**Evidence authenticity:** All screenshots should remain original captures from the ICDFA offline simulator or the local Ubuntu environment. No stock images, recreated terminal output or screenshots from other people should be used.
 
 ## Lab evidence guides
 
