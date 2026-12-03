@@ -18,7 +18,7 @@ All seven screenshots have been added.
 - **Evidence:** Shows that the simulated VM `vm-demo` was created, started and listed with a final state of `running`. This was completed in the ICDFA simulator, not in a live Azure environment.
 - **Screenshot:** `E02-01-vm-lifecycle.png`
 
-![E02-01 VM lifecycle and inventory](../../evidence/images/lab02-compute-network-linux/E02-01-vm-lifecycle.png)
+![E02-01 VM lifecycle and inventory](../../evidence/images/lab02-compute-network-linux/E02-01-vm-lifecycle.PNG)
 
 ## E02-02: NSG allow and deny decision tests
 
@@ -31,7 +31,7 @@ All seven screenshots have been added.
 - **Evidence:** Shows that SSH traffic from the approved source `192.168.56.20` was allowed, while traffic from `203.0.113.20` was denied by the simulated NSG.
 - **Screenshot:** `E02-02-nsg-decision-tests.png`
 
-![E02-02 NSG allow and deny decision tests](../../evidence/images/lab02-compute-network-linux/E02-02-nsg-decision-tests.png)
+![E02-02 NSG allow and deny decision tests](../../evidence/images/lab02-compute-network-linux/E02-02-nsg-decision-tests.PNG)
 
 ## E02-03: SSH exposure policy finding
 
@@ -44,7 +44,7 @@ All seven screenshots have been added.
 - **Evidence:** Shows the `ssh-exposure` finding after a broad SSH test rule was deliberately added to `nsg-demo`.
 - **Screenshot:** `E02-03-ssh-exposure-before-remediation.png`
 
-![E02-03 SSH exposure policy finding](../../evidence/images/lab02-compute-network-linux/E02-03-ssh-exposure-before-remediation.png)
+![E02-03 SSH exposure policy finding](../../evidence/images/lab02-compute-network-linux/E02-03-ssh-exposure-before-remediation.PNG)
 
 ## E02-04: Policy result after remediation
 
@@ -57,7 +57,7 @@ All seven screenshots have been added.
 - **Evidence:** Shows that the broad priority-200 rule was removed and the following policy check returned zero findings. The restricted priority-100 rule remained in place.
 - **Screenshot:** `E02-04-policy-after-remediation.png`
 
-![E02-04 Policy result after remediation](../../evidence/images/lab02-compute-network-linux/E02-04-policy-after-remediation.png)
+![E02-04 Policy result after remediation](../../evidence/images/lab02-compute-network-linux/E02-04-policy-after-remediation.PNG)
 
 ## E02-05: Local HTTP service running
 
@@ -70,7 +70,7 @@ All seven screenshots have been added.
 - **Evidence:** Shows the Python health-check service running as a process on Ubuntu. This was a local Linux task, not an Azure resource.
 - **Screenshot:** `E02-05-http-service-running.png`
 
-![E02-05 Local HTTP service running](../../evidence/images/lab02-compute-network-linux/E02-05-http-service-running.png)
+![E02-05 Local HTTP service running](../../evidence/images/lab02-compute-network-linux/E02-05-http-service-running.PNG)
 
 ## E02-06: Localhost port verification
 
@@ -83,7 +83,7 @@ All seven screenshots have been added.
 - **Evidence:** Shows port 8088 listening on `127.0.0.1` only. The terminal capture also includes the response from the health endpoint.
 - **Screenshot:** `E02-06-localhost-port-verification.png`
 
-![E02-06 Localhost port verification](../../evidence/images/lab02-compute-network-linux/E02-06-localhost-port-verification.png)
+![E02-06 Localhost port verification](../../evidence/images/lab02-compute-network-linux/E02-06-localhost-port-verification.PNG)
 
 ## E02-07: HTTP health check response
 
@@ -92,7 +92,7 @@ All seven screenshots have been added.
 - **Evidence:** Shows the healthy JSON response returned by the local service's `/health` endpoint.
 - **Screenshot:** `E02-07-http-health-check.png`
 
-![E02-07 HTTP health check response](../../evidence/images/lab02-compute-network-linux/E02-07-http-health-check.png)
+![E02-07 HTTP health check response](../../evidence/images/lab02-compute-network-linux/E02-07-http-health-check.PNG)
 
 ## Evidence notes
 
