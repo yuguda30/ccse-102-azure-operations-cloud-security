@@ -6,10 +6,10 @@ This folder holds the supporting evidence for the four laboratories. Everything 
 
 | Item | Status |
 | --- | --- |
-| Screenshots in `images/` | Placeholders only. Add your own originals. |
+| Screenshots in `images/` | originals from the labs. |
 | Terminal logs in `logs/` | Optional. Folders are kept with `.gitkeep`. |
-| `cloud_operations_report.json` | **Placeholder.** Replace with the original generated file. |
-| `SHA256SUMS.txt` | **Placeholder.** Generate from the original JSON. |
+| `cloud_operations_report.json` | original generated file. |
+| `SHA256SUMS.txt` | Generate from the original JSON. |
 | `risk-register/` | Completed (assessment estimates). |
 | `evidence-index.md` | Master list of all expected screenshots. |
 
