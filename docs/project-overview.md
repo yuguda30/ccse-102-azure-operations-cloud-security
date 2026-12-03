@@ -24,7 +24,7 @@ Before this module, I completed the 3MTT Cloud Computing programme and developed
 
 - Not a live Azure deployment. No Azure subscription or tenant was used.
 - Not a production system or a security product.
-- Not a replacement for my separate PDF assessment report, which was submitted through the ICDFA workflow.
+- Not a replacement for my separate PDF assessment report.
 
 ## The four labs
 
