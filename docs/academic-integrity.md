@@ -2,7 +2,7 @@
 
 ## Who did what
 
-- The practical activities were performed by me ([YOUR FULL NAME]) using the supplied ICDFA offline simulator on my Ubuntu virtual machine.
+- The practical activities were performed by me Muhammad Yuguda using the supplied ICDFA offline simulator on my Ubuntu virtual machine.
 - No real Azure tenant or subscription was used.
 - AI tools assisted with documentation structure, explanations and language improvement.
 - I am responsible for checking the accuracy of every command, output and piece of evidence before relying on or publishing it.
@@ -24,10 +24,9 @@ Not every file in this repository is an original practical output. Please read t
 
 ## Scope of this repository
 
-This repository is a supporting technical portfolio and evidence collection. It is **not** a substitute for the separate PDF assessment report that I submit through the ICDFA assessment workflow, and it does not contain that report.
+This repository is a supporting technical portfolio and evidence collection.
 
 ## Evidence rules I follow
 
 - Screenshots and outputs must be genuine and come from my own practical work.
 - I do not fabricate terminal output, checksums, logs or commit IDs.
-- Placeholders are clearly marked until replaced.
